@@ -1,0 +1,1049 @@
+/* =========================================
+   SMARTPARK FOOTER
+   PREMIUM DESKTOP + MOBILE
+========================================= */
+
+.footer {
+  position: relative;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 8% 90%,
+      rgba(0, 200, 130, 0.13),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 92% 20%,
+      rgba(0, 130, 255, 0.10),
+      transparent 25%
+    ),
+    #091722;
+
+  color: #ffffff;
+}
+
+
+/* =========================================
+   DECORATIVE BACKGROUND
+========================================= */
+
+.footer-decoration {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+
+.footer-decoration-one {
+  width: 310px;
+  height: 310px;
+
+  left: -190px;
+  bottom: -150px;
+
+  border:
+    1px solid rgba(0, 200, 140, 0.12);
+
+  box-shadow:
+    0 0 0 45px rgba(0, 200, 140, 0.035),
+    0 0 0 90px rgba(0, 200, 140, 0.02);
+}
+
+
+.footer-decoration-two {
+  width: 230px;
+  height: 230px;
+
+  right: -160px;
+  top: -120px;
+
+  border:
+    1px solid rgba(0, 140, 255, 0.08);
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.footer-container {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1180px;
+
+  margin: 0 auto;
+
+  padding:
+    70px
+    28px
+    60px;
+
+  display: grid;
+
+  grid-template-columns:
+    1.6fr
+    1fr
+    1fr
+    1fr;
+
+  gap: 45px;
+}
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.footer-brand {
+  min-width: 0;
+}
+
+
+.footer-logo {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  color: #ffffff;
+
+  text-decoration: none;
+}
+
+
+.footer-logo-icon {
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #00c978,
+      #008cf0
+    );
+
+  font-size: 21px;
+
+  box-shadow:
+    0 8px 20px rgba(0, 150, 230, 0.16);
+}
+
+
+.footer-logo span {
+  color: #ffffff;
+
+  font-size: 27px;
+
+  font-weight: 800;
+
+  letter-spacing: -1px;
+}
+
+
+.footer-logo strong {
+  color: #00c878;
+}
+
+
+.footer-description {
+  max-width: 300px;
+
+  margin:
+    20px
+    0
+    24px;
+
+  color: #91a2b2;
+
+  font-size: 12px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   SOCIAL
+========================================= */
+
+.footer-social {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+
+.footer-social a {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border:
+    1px solid rgba(255, 255, 255, 0.04);
+
+  border-radius: 10px;
+
+  color: #aebbc8;
+
+  background:
+    rgba(255, 255, 255, 0.06);
+
+  text-decoration: none;
+
+  font-size: 13px;
+
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease,
+    background 0.25s ease;
+}
+
+
+.footer-social a:hover {
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #00c878,
+      #008cf0
+    );
+
+  transform:
+    translateY(-3px);
+}
+
+
+/* =========================================
+   FOOTER COLUMNS
+========================================= */
+
+.footer-column {
+  min-width: 0;
+}
+
+
+.footer-column-header {
+  width: 100%;
+
+  padding: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  border: none;
+
+  background: transparent;
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  text-align: left;
+}
+
+
+.footer-column-header h3 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 15px;
+
+  font-weight: 750;
+}
+
+
+.footer-column-header svg {
+  display: none;
+
+  color: #ffffff;
+
+  font-size: 11px;
+
+  transition:
+    transform 0.3s ease;
+}
+
+
+.footer-column-links {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 16px;
+
+  margin-top: 23px;
+}
+
+
+.footer-column-links a {
+  width: fit-content;
+
+  color: #91a1b1;
+
+  text-decoration: none;
+
+  font-size: 11px;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+.footer-column-links a:hover {
+  color: #00c878;
+
+  transform:
+    translateX(4px);
+}
+
+
+/* =========================================
+   LOWER FOOTER
+========================================= */
+
+.footer-lower {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+
+  border-top:
+    1px solid rgba(255, 255, 255, 0.09);
+}
+
+
+.footer-lower-inner {
+  position: relative;
+
+  width: 100%;
+  max-width: 1180px;
+
+  min-height: 125px;
+
+  margin: 0 auto;
+
+  padding:
+    25px
+    28px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+/* =========================================
+   TAGLINE
+========================================= */
+
+.footer-tagline {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  color: #b0bdc9;
+
+  font-family:
+    "Brush Script MT",
+    "Segoe Script",
+    cursive;
+
+  font-size: 17px;
+
+  line-height: 1.05;
+
+  transform:
+    rotate(-7deg);
+}
+
+
+.footer-tagline::after {
+  content: "";
+
+  width: 75px;
+  height: 2px;
+
+  margin-top: 6px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #00c878,
+      #008cf0
+    );
+
+  transform:
+    rotate(-3deg);
+}
+
+
+/* =========================================
+   APP BUTTONS
+========================================= */
+
+.footer-apps {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+
+.app-store-button {
+  min-width: 165px;
+
+  height: 54px;
+
+  padding:
+    0
+    13px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  border:
+    1px solid #40515f;
+
+  border-radius: 8px;
+
+  color: #ffffff;
+
+  background:
+    rgba(255, 255, 255, 0.025);
+
+  text-decoration: none;
+
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+.app-store-button:hover {
+  border-color: #008cf0;
+
+  background:
+    rgba(0, 140, 240, 0.08);
+
+  transform:
+    translateY(-2px);
+}
+
+
+.app-store-button > svg {
+  flex-shrink: 0;
+
+  font-size: 25px;
+}
+
+
+.app-store-button span {
+  display: flex;
+
+  flex-direction: column;
+
+  color: #ffffff;
+
+  font-size: 16px;
+
+  line-height: 1.1;
+
+  font-weight: 600;
+}
+
+
+.app-store-button small {
+  margin-bottom: 3px;
+
+  color: #c2ccd5;
+
+  font-size: 7px;
+
+  font-weight: 500;
+
+  letter-spacing: 0.3px;
+}
+
+
+/* =========================================
+   BACK TO TOP
+========================================= */
+
+.back-top {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border:
+    1px solid #00bfa0;
+
+  border-radius: 50%;
+
+  color: #ffffff;
+
+  background:
+    rgba(0, 190, 130, 0.05);
+
+  box-shadow:
+    0 0 22px rgba(0, 200, 140, 0.12);
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+.back-top:hover {
+  transform:
+    translateY(-4px);
+
+  background:
+    linear-gradient(
+      135deg,
+      #00c878,
+      #008cf0
+    );
+
+  box-shadow:
+    0 10px 25px
+    rgba(0, 180, 150, 0.22);
+}
+
+
+/* =========================================
+   COPYRIGHT
+========================================= */
+
+.footer-bottom {
+  width: 100%;
+
+  border-top:
+    1px solid rgba(255, 255, 255, 0.09);
+}
+
+
+.footer-bottom > div {
+  width: 100%;
+  max-width: 1180px;
+
+  margin: 0 auto;
+
+  padding:
+    18px
+    28px
+    22px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.footer-bottom p {
+  margin: 0;
+
+  color: #738493;
+
+  font-size: 10px;
+
+  line-height: 1.8;
+}
+
+
+.footer-bottom p + p {
+  display: none;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .footer-container {
+    grid-template-columns:
+      1.4fr
+      1fr
+      1fr;
+
+    gap: 35px;
+  }
+
+
+  .footer-brand {
+    grid-column:
+      1 / -1;
+  }
+
+
+  .footer-description {
+    max-width: 430px;
+  }
+
+
+  .footer-lower-inner {
+    gap: 20px;
+  }
+
+
+  .app-store-button {
+    min-width: 145px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .footer {
+    background:
+      radial-gradient(
+        circle at 0% 75%,
+        rgba(0, 200, 130, 0.14),
+        transparent 30%
+      ),
+      radial-gradient(
+        circle at 100% 10%,
+        rgba(0, 130, 255, 0.09),
+        transparent 28%
+      ),
+      #091722;
+  }
+
+
+  /* =========================================
+     MAIN CONTAINER
+  ========================================= */
+
+  .footer-container {
+    width: 100%;
+
+    padding:
+      48px
+      22px
+      15px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 0;
+  }
+
+
+  /* =========================================
+     BRAND
+  ========================================= */
+
+  .footer-brand {
+    width: 100%;
+
+    padding-bottom: 28px;
+  }
+
+
+  .footer-logo {
+    gap: 10px;
+  }
+
+
+  .footer-logo-icon {
+    width: 43px;
+    height: 43px;
+
+    border-radius: 11px;
+
+    font-size: 19px;
+  }
+
+
+  .footer-logo span {
+    font-size: 24px;
+  }
+
+
+  .footer-description {
+    max-width: 320px;
+
+    margin:
+      17px
+      0
+      20px;
+
+    font-size: 12px;
+
+    line-height: 1.75;
+  }
+
+
+  /* =========================================
+     SOCIAL
+  ========================================= */
+
+  .footer-social {
+    gap: 9px;
+  }
+
+
+  .footer-social a {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 9px;
+
+    font-size: 12px;
+  }
+
+
+  /* =========================================
+     MOBILE ACCORDION
+  ========================================= */
+
+  .footer-column {
+    width: 100%;
+
+    border-top:
+      1px solid rgba(255, 255, 255, 0.13);
+  }
+
+
+  .footer-column:last-child {
+    border-bottom:
+      1px solid rgba(255, 255, 255, 0.13);
+  }
+
+
+  .footer-column-header {
+    min-height: 59px;
+
+    cursor: pointer;
+  }
+
+
+  .footer-column-header h3 {
+    font-size: 15px;
+  }
+
+
+  .footer-column-header svg {
+    display: block;
+  }
+
+
+  .footer-column.open
+  .footer-column-header svg {
+    transform:
+      rotate(180deg);
+  }
+
+
+  .footer-column-links {
+    max-height: 0;
+
+    overflow: hidden;
+
+    opacity: 0;
+
+    margin-top: 0;
+
+    gap: 0;
+
+    transition:
+      max-height 0.35s ease,
+      opacity 0.25s ease,
+      padding 0.35s ease;
+  }
+
+
+  .footer-column.open
+  .footer-column-links {
+    max-height: 260px;
+
+    opacity: 1;
+
+    padding:
+      0
+      0
+      17px;
+  }
+
+
+  .footer-column-links a {
+    width: 100%;
+
+    padding:
+      8px
+      0;
+
+    color: #8d9eae;
+
+    font-size: 11px;
+  }
+
+
+  /* =========================================
+     LOWER
+  ========================================= */
+
+  .footer-lower {
+    border-top: none;
+  }
+
+
+  .footer-lower-inner {
+    width: 100%;
+
+    min-height: auto;
+
+    padding:
+      35px
+      22px
+      24px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 27px;
+  }
+
+
+  /* =========================================
+     TAGLINE
+  ========================================= */
+
+  .footer-tagline {
+    order: 1;
+
+    font-size: 17px;
+  }
+
+
+  /* =========================================
+     APP BUTTONS
+  ========================================= */
+
+  .footer-apps {
+    order: 2;
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+  }
+
+
+  .app-store-button {
+    width: 180px;
+
+    min-width: 180px;
+
+    height: 50px;
+
+    justify-content: center;
+
+    border-radius: 8px;
+  }
+
+
+  .app-store-button > svg {
+    font-size: 22px;
+  }
+
+
+  .app-store-button span {
+    font-size: 14px;
+  }
+
+
+  /* =========================================
+     BACK TOP
+  ========================================= */
+
+  .back-top {
+    order: 3;
+
+    width: 48px;
+    height: 48px;
+
+    font-size: 15px;
+  }
+
+
+  /* =========================================
+     COPYRIGHT
+  ========================================= */
+
+  .footer-bottom {
+    border-top:
+      1px solid rgba(255, 255, 255, 0.09);
+  }
+
+
+  .footer-bottom > div {
+    padding:
+      22px
+      20px
+      28px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+  }
+
+
+  .footer-bottom p {
+    font-size: 9px;
+
+    line-height: 1.8;
+  }
+
+
+  .footer-bottom p + p {
+    display: block;
+
+    color: #657687;
+  }
+
+
+  /* =========================================
+     DECORATIONS
+  ========================================= */
+
+  .footer-decoration-one {
+    width: 240px;
+    height: 240px;
+
+    left: -180px;
+    bottom: 90px;
+  }
+
+
+  .footer-decoration-two {
+    width: 180px;
+    height: 180px;
+
+    right: -130px;
+    top: 20px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .footer-container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+
+  .footer-logo span {
+    font-size: 22px;
+  }
+
+
+  .footer-description {
+    font-size: 11px;
+  }
+
+
+  .footer-social a {
+    width: 36px;
+    height: 36px;
+  }
+
+
+  .footer-column-header {
+    min-height: 56px;
+  }
+
+
+  .footer-column-header h3 {
+    font-size: 14px;
+  }
+
+
+  .footer-lower-inner {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+
+  .app-store-button {
+    width: 175px;
+
+    min-width: 175px;
+  }
+
+}
